@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Projects</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f8ff;
+    color: #002b4d;
+}
+
+/* Navbar */
+nav {
+    background-color: #004080;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #cce6ff;
+}
+
+header h1 {
+    font-size: 2.8rem;
+}
+
+/* Project Section */
+.project {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.project img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0, 64, 128, 0.85);
+    color: white;
+    width: 100%;
+    padding: 25px;
+    transform: translateY(100%);
+    transition: 0.4s ease;
+}
+
+.project:hover .overlay {
+    transform: translateY(0);
+}
+
+.project:hover img {
+    transform: scale(1.05);
+}
+
+.overlay h3 {
+    margin-bottom: 10px;
+}
+
+.overlay p {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.overlay a {
+    color: #99ccff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #004080;
+    color: white;
+    margin-top: 60px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="aboutme.html">Aboutme</a>
+    <a href="contacts.html">Contact</a>
+</nav>
+
+<header>
+    <h1>My Projects</h1>
+    <p>Hover to view details and visit</p>
+</header>
+
+<!-- Project 1 -->
+<div class="project">
+    <a href="https://drive.google.com/file/d/1Nlz1muHCOa5NNrxHgB-9mYu-TIL4F-c_/view?usp=sharing" target="_blank">
+        <img src="projects1.jpg" alt="Project 1">
+        <div class="overlay">
+            <h3>BAYANIHAN RIDES</h3>
+            <p> OUR VIDEO PITCH FOR ENTREPRENEURIAL.</p>
+            <span>View Project →</span>
+        </div>
+    </a>
+</div>
+
+<!-- Project 2 -->
+<div class="project">
+    <a href="https://drive.google.com/file/d/1bYdPEK2FX0ZVEuZxK3hiwkv2TBFLuJ8E/view?usp=sharing" target="_blank">
+        <img src="projects2.jpg" alt="Project 2">
+        <div class="overlay">
+            <h3>LAFVIN ROBOT</h3>
+            <p>OUR FINAL PROJECT FOR EMBEDDED SYSTEM.</p>
+            <span>View Project →</span>
+        </div>
+    </a>
+</div>
+
+<!-- Project 3 -->
+<div class="project">
+    <a href="https://drive.google.com/file/d/1ulpRqdKr4BYJb8jUlZ9R50ctFPof1BNp/view?usp=sharing" target="_blank">
+        <img src="projects3.jpg" alt="Project 3">
+        <div class="overlay">
+            <h3>STUDENT INFORMATION SYSTEM</h3>
+            <p>OUR FINAL PROJECT FOR OBJECT-ORIENTED PROGRAMMING</p>
+            <span>View Project →</span>
+        </div>
+    </a>
+</div>
+
+<!-- Project 4 -->
+<div class="project">
+    <a href="https://drive.google.com/file/d/1Ph4VzZ0Uos4fFvPmAuT8ewpNEkqTYzZZ/view?usp=sharing" target="_blank">
+        <img src="projects4.jpg" alt="Project 4">
+        <div class="overlay">
+            <h3>ICHIGO WALLPAPER</h3>
+            <p>MY FIRST TIME TRYING TO EDIT USING ADOBE PHOTOSHOP.</p>
+            <span>View Project →</span>
+        </div>
+    </a>
+</div>
+
+<!-- Project 5 -->
+<div class="project">
+    <a href="https://docs.google.com/document/d/1y226NOa2AIImNcVkYsCtZEE8Ivfzf1VWv9FbyMI8s8M/edit?usp=sharing" target="_blank">
+        <img src="projects5.png" alt="Project 5">
+        <div class="overlay">
+            <h3>PROFILE OF STRENGTH</h3>
+            <p>Renaissance-inspired digital portrait of a young man.</p>
+            <span>View Project →</span>
+        </div>
+    </a>
+</div>
+
+<footer>
+    DAN ZUES ALEXIS M. DELOTA
+</footer>
+
+</body>
+</html>

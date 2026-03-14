@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+
+        /* Sticky footer layout */
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(145deg, #f0f8ff 0%, #d4e6f1 100%);
+            color: #003153; /* deeper navy */
+        }
+
+        /* ---------- NAVBAR (cleaner) ---------- */
+        nav {
+            background-color: #00274d;
+            padding: 1.2rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,20,40,0.2);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 1.8rem;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+            letter-spacing: 0.5px;
+            transition: all 0.2s;
+            padding: 0.3rem 0.6rem;
+            border-radius: 40px;
+        }
+
+        nav a:hover {
+            background-color: #3a5f8b;
+            color: #fff;
+        }
+
+        /* ---------- MAIN ---------- */
+        main {
+            flex: 1;
+            padding: 3rem 5%;
+            max-width: 1600px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* ---------- HEADER (refined) ---------- */
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #001f3f;
+            text-shadow: 2px 2px 0 rgba(255,255,255,0.5);
+        }
+
+        header p {
+            font-size: 1.5rem;
+            color: #1e4a6d;
+            border-bottom: 2px dashed #6c9ac3;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        /* ---------- GALLERY (responsive grid) ---------- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        /* ---------- CARD (elegant) ---------- */
+        .card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(2px);
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 20px 30px -10px rgba(0, 40, 80, 0.25);
+            transition: transform 0.3s ease, box-shadow 0.4s;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.01);
+            box-shadow: 0 30px 40px -10px #002b4f;
+        }
+
+        /* image container for perfect square, no extra stretch */
+        .card .image-wrapper {
+            width: 100%;
+            aspect-ratio: 1 / 1;          /* forces square */
+            overflow: hidden;
+            background-color: #bed9f2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;             /* keeps square crop, no distortion */
+            transition: transform 0.5s, filter 0.3s;
+            display: block;
+            cursor: pointer;
+        }
+
+        .card img:hover {
+            transform: scale(1.03);
+            filter: brightness(1.02) saturate(1.1);
+        }
+
+        /* card content */
+        .card-content {
+            padding: 1.5rem 1.2rem 1.8rem;
+            font-size: 1.2rem;
+            font-weight: 500;
+            text-align: center;
+            background: white;
+            color: #002b4f;
+            border-top: 2px solid #c7e0f5;
+            line-height: 1.4;
+            letter-spacing: 0.2px;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* ---------- FOOTER (matching) ---------- */
+        footer {
+            background-color: #00274d;
+            color: #e1f0ff;
+            text-align: center;
+            padding: 1.8rem;
+            font-size: 1.3rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            border-top: 3px solid #608fc9;
+        }
+
+        /* small screens fine-tuning */
+        @media (max-width: 600px) {
+            nav a {
+                margin: 0 0.7rem;
+                font-size: 1rem;
+            }
+            header h1 {
+                font-size: 2.8rem;
+            }
+            .gallery {
+                gap: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="contacts.html">Contact</a>
+</nav>
+
+<main>
+    <header>
+        <h1>About Me</h1>
+        <p>Moments, memories, and dreams</p>
+    </header>
+
+    <section class="gallery">
+        <!-- card 1 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo1.jpg" target="_blank">
+                    <img src="aboutme1.jpg" alt="championship moment">
+                </a>
+            </div>
+            <div class="card-content">U19 LAMBO CUP CHAMPION.</div>
+        </div>
+
+        <!-- card 2 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo2.jpg" target="_blank">
+                    <img src="aboutme2.jpg" alt="pictorial">
+                </a>
+            </div>
+            <div class="card-content">PICTORIAL.</div>
+        </div>
+
+        <!-- card 3 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo3.jpg" target="_blank">
+                    <img src="aboutme3.jpg" alt="Pangil Bridge">
+                </a>
+            </div>
+            <div class="card-content">PANGIL BRIDGE.</div>
+        </div>
+
+        <!-- card 4 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo4.jpg" target="_blank">
+                    <img src="aboutme4.jpg" alt="football team first eleven">
+                </a>
+            </div>
+            <div class="card-content">NEMSU LIANGA FOOTBALL TEAM FIRST ELEVEN.</div>
+        </div>
+
+        <!-- card 5 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo5.jpg" target="_blank">
+                    <img src="aboutme5.jpg" alt="Nemsuans">
+                </a>
+            </div>
+            <div class="card-content">NEMSUANS.</div>
+        </div>
+
+        <!-- card 6 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo6.jpg" target="_blank">
+                    <img src="aboutme6.jpg" alt="first morning training">
+                </a>
+            </div>
+            <div class="card-content">FIRST MORNING TRAINING.</div>
+        </div>
+
+        <!-- card 7 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo7.jpg" target="_blank">
+                    <img src="aboutme7.jpg" alt="big win">
+                </a>
+            </div>
+            <div class="card-content">BIG WIN AGAINST AGSURRFA.</div>
+        </div>
+
+        <!-- card 8 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo8.jpg" target="_blank">
+                    <img src="aboutme8.jpg" alt="tune up game">
+                </a>
+            </div>
+            <div class="card-content">TUNE UP GAME AGAINST LIANGA COMPREHENSIVE HIGH SCHOOL FOOTBALL TEAM</div>
+        </div>
+
+        <!-- card 9 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo9.jpg" target="_blank">
+                    <img src="aboutme9.jpg" alt="watching the game">
+                </a>
+            </div>
+            <div class="card-content">WATCHING THE GAME BETWEEN NEMSU LIANGA AND CSU FOOTBALL TEAM.</div>
+        </div>
+
+        <!-- card 10 -->
+        <div class="card">
+            <div class="image-wrapper">
+                <a href="photo10.jpg" target="_blank">
+                    <img src="aboutme10.jpg" alt="before the game">
+                </a>
+            </div>
+            <div class="card-content">MY PICTURE BEFORE THE GAME.</div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    DAN ZUES ALEXIS M. DELOTA
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sticky footer layout */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background: #e6f2ff;
+    color: #003366;
+}
+
+/* Navbar */
+nav {
+    background-color: #003366;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 25px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+/* Card style content */
+.card {
+    background-color: white;
+    padding: 50px 40px;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Circle face image */
+.card img.face {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 25px;
+    border: 4px solid #0066cc;
+}
+
+/* Headings and text */
+.card h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/* Buttons */
+.card .btn {
+    display: block;
+    padding: 15px 30px;
+    margin: 15px auto;
+    width: 60%;
+    max-width: 250px;
+    background-color: #0066cc;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.card .btn:hover {
+    background-color: #004080;
+}
+
+/* Footer */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="contacts.html">Contact</a>
+</nav>
+
+<main>
+    <div class="card">
+        
+        <!-- Face image -->
+        <img src="myface.jpg" alt="My Face" class="face">
+
+        <h1>Welcome to My Portfolio</h1>
+        
+        <p>
+            This is my portfolio, Enjoyy loooookingggg.
+        </p>
+         
+        <a href="projects.html" class="btn">View Projects</a>
+        <a href="aboutme.html" class="btn">About Me</a>
+        <a href="contacts.html" class="btn">Contact Me</a>
+        <a href="index.html" class="btn">View Home</a>
+
+    </div>
+</main>
+
+<footer>
+    DAN ZUES ALEXIS M. DELOTA
+</footer>
+
+</body>
+</html>
